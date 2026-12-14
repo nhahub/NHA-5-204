@@ -1,6 +1,7 @@
 # Restaurant Order Processing Automation
 
 **DEPI Graduation Project — Digital Egypt Pioneers Initiative (MCIT)**  
+**Group / Repository:** `nhahub/NHA-5-204`  
 **Track:** `AI Automation Workflow with N8N Professional`  
 **Live Admin Dashboard:** https://restourant21.vercel.app  
 
@@ -10,11 +11,11 @@
 
 | Deliverable | Folder / File |
 |---|---|
-| **Project Source Code** | [`01_Project_Source_Code/`](./01_Project_Source_Code/) (157-node n8n workflow, `error depi` handler, PostgreSQL/Supabase DDL, Docker Compose, `.env.example`, README) |
-| **Project Documentation (PDF)** | [`02_Project_Documentation/Project_Documentation_Restaurant_Order_Processing_Automation.pdf`](./02_Project_Documentation/Project_Documentation_Restaurant_Order_Processing_Automation.pdf) |
-| **Project Proposal (PDF)** | [`02_Project_Documentation/Project_Proposal_Restaurant_Order_Processing_Automation.pdf`](./02_Project_Documentation/Project_Proposal_Restaurant_Order_Processing_Automation.pdf) & [`Restaurant-Order-Processing-Automation-Proposal.pdf`](./02_Project_Documentation/Restaurant-Order-Processing-Automation-Proposal.pdf) |
-| **Presentation (PDF)** | [`03_Presentation/Restaurant_Order_Processing_Automation_Presentation.pdf`](./03_Presentation/Restaurant_Order_Processing_Automation_Presentation.pdf) |
-| **Infographic (PNG & PDF)** | [`04_Infographic/Restaurant_Order_Processing_Automation_Infographic.png`](./04_Infographic/Restaurant_Order_Processing_Automation_Infographic.png) & [`Restaurant_Order_Processing_Automation_Infographic.pdf`](./04_Infographic/Restaurant_Order_Processing_Automation_Infographic.pdf) |
+| **1. Project Source Code** | [`01_Project_Source_Code/`](./01_Project_Source_Code/) (155-node n8n workflow, PostgreSQL/Supabase DDL, Docker Compose, `.env.example`, README) |
+| **2. Presentation (PDF)** | [`03_Presentation/Restaurant_Order_Processing_Automation_Presentation.pdf`](./03_Presentation/Restaurant_Order_Processing_Automation_Presentation.pdf) |
+| **3. Infographic (PNG & PDF)** | [`04_Infographic/Restaurant_Order_Processing_Automation_Infographic.png`](./04_Infographic/Restaurant_Order_Processing_Automation_Infographic.png) & [`Restaurant_Order_Processing_Automation_Infographic.pdf`](./04_Infographic/Restaurant_Order_Processing_Automation_Infographic.pdf) |
+| **4. Project Documentation (PDF)** | [`02_Project_Documentation/Project_Documentation_Restaurant_Order_Processing_Automation.pdf`](./02_Project_Documentation/Project_Documentation_Restaurant_Order_Processing_Automation.pdf) |
+| **5. Project Proposal (PDF)** | [`05_Project_Proposal/Restaurant-Order-Processing-Automation-Proposal.pdf`](./05_Project_Proposal/Restaurant-Order-Processing-Automation-Proposal.pdf) (also in [`02_Project_Documentation/`](./02_Project_Documentation/)) |
 
 ---
 

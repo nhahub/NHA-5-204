@@ -1,7 +1,7 @@
 # Restaurant Order Processing Automation
 
 **DEPI Graduation Project — Track:** `AI Automation Workflow with N8N Professional`  
-**Repository:** https://github.com/omarjoker228-alt/Restaurant-Order-Processing-Automation/tree/main  
+**Repository:** https://github.com/nhahub/NHA-5-204/tree/main  
 **Live Admin Dashboard:** https://restourant21.vercel.app  
 
 ---
@@ -49,8 +49,8 @@ Instead of relying on manual POS entry or third-party delivery marketplaces (whi
 
 1. **Clone the repository and configure environment variables:**
    ```bash
-   git clone https://github.com/omarjoker228-alt/Restaurant-Order-Processing-Automation.git
-   cd Restaurant-Order-Processing-Automation/01_Project_Source_Code
+   git clone https://github.com/nhahub/NHA-5-204.git
+   cd NHA-5-204/01_Project_Source_Code
    cp .env.example .env
    ```
 2. **Start the containerized stack:**
